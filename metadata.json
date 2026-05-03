@@ -1,0 +1,6 @@
+{
+  "name": "Nandan History Academy",
+  "description": "Live Conversational AI History Agent for Nandan Sir's History Academy.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
